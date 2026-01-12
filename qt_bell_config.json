@@ -1,0 +1,29 @@
+{
+  "school_type": "custom",
+  "first_lesson_time": "08:30",
+  "lesson_duration": 45,
+  "break_duration": 10,
+  "long_break_after": 3,
+  "long_break_duration": 20,
+  "num_lessons": 7,
+  "warning_minutes": 1,
+  "sound_file": "bell.wav",
+  "auto_adjust": true,
+  "weekend_days": [
+    "Saturday",
+    "Sunday"
+  ],
+  "exclude_dates": [],
+  "custom_schedule": [
+    {
+      "name": "Урок 1",
+      "start": "15:10",
+      "end": "15:23",
+      "active": true
+    }
+  ],
+  "volume": 99,
+  "enable_notifications": true,
+  "enable_sound": true,
+  "theme": "light"
+}
